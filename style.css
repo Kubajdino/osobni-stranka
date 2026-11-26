@@ -317,7 +317,25 @@ footer p {
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  main {
+    max-width: 62rem;
+    margin: 2.5rem auto;
+    gap: 2.75rem;
+  }
+
+  .card {
+    padding: 1.75rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  th,
+  td {
+    padding: 1rem 1.25rem;
+  }
 }
 
 @media (min-width: 80em) {
