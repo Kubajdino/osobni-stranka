@@ -275,6 +275,7 @@ footer {
 footer p {
   margin: 0;
 }
+
 @media (min-width: 40em) {
   /* TODO */
 }
@@ -289,7 +290,16 @@ footer p {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-translucent: rgba(30, 41, 59, 0.88);
+    --surface-alt: #273449;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --primary: #60a5fa;
+    --primary-hover: #93c5fd;
+    --border: #334155;
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
   }
 }
 
