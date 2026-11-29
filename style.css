@@ -377,7 +377,63 @@ footer p {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg: #ffffff;
+    --bg-gradient: none;
+    --surface: #ffffff;
+    --surface-alt: #f0f0f0;
+    --text: #000000;
+    --text-muted: #000000;
+    --primary: #002999;
+    --primary-hover: #00144d;
+    --border: #000000;
+    --shadow: none;
+  }
+
+  body {
+    background-image: none;
+  }
+
+  .site-header,
+  .card,
+  #projekty img,
+  table,
+  th,
+  td,
+  footer {
+    border-width: 2px;
+  }
+
+  .site-header nav a {
+    border: 2px solid var(--border);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --bg-gradient: none;
+    --surface: #000000;
+    --surface-alt: #1a1a1a;
+    --text: #ffffff;
+    --text-muted: #ffffff;
+    --primary: #80c4ff;
+    --primary-hover: #b3dcff;
+    --border: #ffffff;
+    --shadow: none;
+  }
+
+  .site-header nav a:hover {
+    background-color: var(--primary);
+    color: #000000;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
