@@ -6,10 +6,10 @@
   --surface-translucent: rgba(255, 255, 255, 0.75);
   --surface-alt: #eef2f6;
   --text: #1e293b;
-  --text-muted: #475569;
+  --text-muted: #334155;
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
-  --border: #cbd5e1;
+  --border: #94a3b8;
   --shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
   --radius: 12px;
 }
@@ -382,7 +382,7 @@ footer p {
     --surface-translucent: rgba(30, 41, 59, 0.75);
     --surface-alt: #273449;
     --text: #f1f5f9;
-    --text-muted: #94a3b8;
+    --text-muted: #cbd5e1;
     --primary: #60a5fa;
     --primary-hover: #93c5fd;
     --border: #334155;
