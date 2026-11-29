@@ -273,6 +273,22 @@ footer p {
   margin: 0;
 }
 
+a {
+  color: var(--primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+  text-underline-offset: 5px;
+}
+
+section {
+  scroll-margin-top: 1.5rem;
+}
+
 @media (min-width: 40em) {
   .site-header {
     padding: 2.25rem 1.5rem 1.5rem;
@@ -437,7 +453,20 @@ footer p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  #projekty article.card:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
