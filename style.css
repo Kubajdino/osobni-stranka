@@ -1,6 +1,8 @@
 :root {
   --bg: #f4f6f9;
+  --bg-gradient: radial-gradient(circle at top right, #dbeafe, transparent 60%);
   --surface: #ffffff;
+  --surface-translucent: rgba(255, 255, 255, 0.5);
   --surface-alt: #eef2f6;
   --text: #1e293b;
   --text-muted: #475569;
@@ -138,13 +140,13 @@ h2 {
 }
 
 .card {
-  background-color: var(--surface);
+  background-color: var(--surface-translucent);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.5rem;
   box-shadow: var(--shadow);
 }
-
 #o-mne {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -381,7 +383,7 @@ section {
   :root {
     --bg: #0f172a;
     --surface: #1e293b;
-    --surface-translucent: rgba(30, 41, 59, 0.88);
+    --surface-translucent: rgba(30, 41, 59, 0.5);
     --surface-alt: #273449;
     --text: #f1f5f9;
     --text-muted: #94a3b8;
@@ -434,6 +436,7 @@ section {
 
 @media (prefers-color-scheme: dark) and (prefers-contrast: more) {
   :root {
+    --surface-translucent: rgba(30, 41, 59, 0.5);
     --bg: #000000;
     --bg-gradient: none;
     --surface: #000000;
@@ -470,7 +473,14 @@ section {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --surface-translucent: var(--surface);
+  }
+
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
