@@ -484,5 +484,45 @@ section {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    background-image: none;
+  }
+
+  .site-header,
+  .card,
+  table {
+    background-color: Canvas;
+    color: CanvasText;
+    backdrop-filter: none;
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  #o-mne img,
+  #projekty img {
+    border: 2px solid CanvasText;
+  }
+
+  .site-header nav a {
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 2px solid ButtonText;
+  }
+
+  .site-header nav a:hover,
+  .skip-link {
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+    forced-color-adjust: none;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
