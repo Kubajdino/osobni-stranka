@@ -2,7 +2,7 @@
 
 Responzivní a přístupná osobní prezentace vytvořená pomocí sémantického HTML5 a moderního CSS (přístup mobile-first, CSS proměnné, podpora uživatelských předvoleb systému a soulad s WCAG 2.2 na úrovni AA).
 
-- **Nasazená verze:** https://kubajdino.github.io/osobni-stranka1/
+- **Nasazená verze:** https://kubajdino.github.io/osobni-stranka/
 - **Zpráva o přístupnosti:** [ACCESSIBILITY.md](./ACCESSIBILITY.md)
 
 ## Media rules
