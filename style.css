@@ -1,8 +1,9 @@
 :root {
+  color-scheme: light dark;
   --bg: #f4f6f9;
   --bg-gradient: radial-gradient(circle at top right, #dbeafe, transparent 60%);
   --surface: #ffffff;
-  --surface-translucent: rgba(255, 255, 255, 0.5);
+  --surface-translucent: rgba(255, 255, 255, 0.75);
   --surface-alt: #eef2f6;
   --text: #1e293b;
   --text-muted: #475569;
@@ -28,6 +29,7 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.6;
   background-color: var(--bg);
+  background-image: var(--bg-gradient);
   color: var(--text);
 }
 
@@ -41,11 +43,14 @@ a {
   color: var(--primary);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
+  transition: color 0.2s ease;
 }
 
 a:hover {
   color: var(--primary-hover);
+  text-underline-offset: 5px;
 }
+
 :focus-visible {
   outline: 3px solid var(--primary);
   outline-offset: 3px;
@@ -176,7 +181,7 @@ h2 {
 
 #projekty {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 1.25rem;
 }
 
@@ -274,23 +279,6 @@ footer {
 footer p {
   margin: 0;
 }
-
-a {
-  color: var(--primary);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-  transition: color 0.2s ease;
-}
-
-a:hover {
-  color: var(--primary-hover);
-  text-underline-offset: 5px;
-}
-
-section {
-  scroll-margin-top: 1.5rem;
-}
-
 @media (min-width: 40em) {
   .site-header {
     padding: 2.25rem 1.5rem 1.5rem;
@@ -382,8 +370,9 @@ section {
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f172a;
+    --bg-gradient: radial-gradient(circle at top right, #1e3a8a, transparent 60%);
     --surface: #1e293b;
-    --surface-translucent: rgba(30, 41, 59, 0.5);
+    --surface-translucent: rgba(30, 41, 59, 0.75);
     --surface-alt: #273449;
     --text: #f1f5f9;
     --text-muted: #94a3b8;
@@ -399,6 +388,7 @@ section {
     --bg: #ffffff;
     --bg-gradient: none;
     --surface: #ffffff;
+    --surface-translucent: var(--surface);
     --surface-alt: #f0f0f0;
     --text: #000000;
     --text-muted: #000000;
@@ -436,7 +426,7 @@ section {
 
 @media (prefers-color-scheme: dark) and (prefers-contrast: more) {
   :root {
-    --surface-translucent: rgba(30, 41, 59, 0.5);
+    --surface-translucent: var(--surface);
     --bg: #000000;
     --bg-gradient: none;
     --surface: #000000;

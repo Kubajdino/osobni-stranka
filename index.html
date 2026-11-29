@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Jakub Moravec – osobní stránka</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <h1>Jakub Moravec</h1>
-    <p>Super cool  student IT</p>
+    <p>Super cool student IT</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,37 +27,33 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <img src="./img/ja.jpg" alt="">
-      <p>Jsem studnet stredni elektrotechnicke skoly, kde studuji IT. Poslednich 9 let hraji florbal a celkove me velmi bavi sport. Nove jsem take zacal hrat i na kytaru.</p>
+      <img src="./img/ja.jpg" alt="Fotografie Jakuba Moravce">
+      <p>Jsem student střední elektrotechnické školy, kde studuji IT. Posledních 9 let hraji florbal a celkově mě velmi baví sport. Nově jsem také začal hrát na kytaru.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>Stin nad hradem Eldor</h3>
-        <p>Textova hra kde se prochazeji mistnosti, sbiraji predmety a porazi nepratele.</p>
-        <img src="/img/eldor.jpg" alt="Obrazek conzole pri hrani">
+        <h3>Stín nad hradem Eldor</h3>
+        <p>Textová hra, kde se procházejí místnosti, sbírají předměty a porážejí nepřátelé.</p>
+        <img src="./img/eldor.jpg" alt="Ukázka konzole při hraní textové hry Stín nad hradem Eldor">
       </article>
       <article class="card">
-        <h3>Web Horska vyhlidka</h3>
-        <p>Webova stranka pro hroskou chatu.</p>
-        <img src="/img/horska-chata.jpg" alt="Fotka uvodni stranky">
+        <h3>Web Horská vyhlídka</h3>
+        <p>Webová stránka pro horskou chatu.</p>
+        <img src="./img/horska-chata.jpg" alt="Náhled úvodní stránky webu Horská vyhlídka">
       </article>
       <article class="card">
-        <h3>Server na zobrazeni rozvrhu</h3>
-        <p>RPI sever ktery sidli zmeny rozvrhu z excelu na display.</p>
-        <img src="/img/RPI-rozveh.jpg" alt="Obrazek RPI">
+        <h3>Server na zobrazení rozvrhu</h3>
+        <p>RPi server, který sdílí změny rozvrhu z Excelu na displej.</p>
+        <img src="./img/RPI-rozveh.jpg" alt="Zapojení Raspberry Pi pro zobrazování rozvrhu">
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>Skills</caption>
+        <caption>Přehled dovedností</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -67,20 +62,20 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Anglictina</th>
+            <th scope="row">Angličtina</th>
             <td>C1</td>
           </tr>
           <tr>
             <th scope="row">HTML</th>
-            <td>Pokrocily</td>
+            <td>Pokročilý</td>
           </tr>
           <tr>
             <th scope="row">C#</th>
-            <td>Pokrocily</td>
+            <td>Pokročilý</td>
           </tr>
           <tr>
             <th scope="row">SQL</th>
-            <td>Zakladni</td>
+            <td>Základní</td>
           </tr>
         </tbody>
       </table>
@@ -89,7 +84,6 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
         <p>E-mail: <a href="mailto:jakubmor2008@seznam.cz">jakubmor2008@seznam.cz</a></p>
       </address>
     </section>
